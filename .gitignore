@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.RData
+Rplots.pdf
+*.png
+wyniki_*.csv
+predykcje_test.csv
